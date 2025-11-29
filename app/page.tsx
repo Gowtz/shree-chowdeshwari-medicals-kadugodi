@@ -3,6 +3,7 @@ import { Hero } from "@/components/home/Hero";
 import { Features } from "@/components/home/Features";
 import { Products } from "@/components/home/Products";
 import { Testimonials } from "@/components/home/Testimonials";
+import { Contact } from "@/components/home/Contact";
 import { Footer } from "@/components/layout/Footer";
 
 export default function Home() {
@@ -14,6 +15,7 @@ export default function Home() {
         <Features />
         <Products />
         <Testimonials />
+        <Contact />
       </main>
       <Footer />
     </div>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Facebook, Twitter, Instagram, Mail, Phone, MapPin } from "lucide-react";
+import { Facebook, Twitter, Instagram } from "lucide-react";
 
 export function Footer() {
     return (
@@ -7,7 +7,7 @@ export function Footer() {
             <h2 id="footer-heading" className="sr-only">
                 Footer
             </h2>
-            <div className="mx-auto max-w-7xl px-6 pb-8 pt-16 sm:pt-24 lg:px-8 lg:pt-32">
+            <div className="mx-auto max-w-7xl px-6 pb-8 pt-16 lg:px-8">
                 <div className="xl:grid xl:grid-cols-3 xl:gap-8">
                     <div className="space-y-8">
                         <div className="flex items-center gap-2">
@@ -50,7 +50,7 @@ export function Footer() {
                                         </Link>
                                     </li>
                                     <li>
-                                        <Link href="#products" className="text-sm leading-6 text-gray-300 hover:text-white">
+                                        <Link href="#medicines" className="text-sm leading-6 text-gray-300 hover:text-white">
                                             Medicines
                                         </Link>
                                     </li>
@@ -62,37 +62,7 @@ export function Footer() {
                                 </ul>
                             </div>
                             <div className="mt-10 md:mt-0">
-                                <h3 className="text-sm font-semibold leading-6 text-white">Contact</h3>
-                                <ul role="list" className="mt-6 space-y-4">
-                                    <li className="flex items-center gap-2 text-sm leading-6 text-gray-300">
-                                        <MapPin className="h-5 w-5 text-primary" />
-                                        123 Medical Street, Health City
-                                    </li>
-                                    <li className="flex items-center gap-2 text-sm leading-6 text-gray-300">
-                                        <Phone className="h-5 w-5 text-primary" />
-                                        +91 98765 43210
-                                    </li>
-                                    <li className="flex items-center gap-2 text-sm leading-6 text-gray-300">
-                                        <Mail className="h-5 w-5 text-primary" />
-                                        info@shreechowdeshwari.com
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div className="mt-10 md:mt-0">
-                            <h3 className="text-sm font-semibold leading-6 text-white mb-6">Location</h3>
-                            <div className="h-48 w-full rounded-lg overflow-hidden bg-gray-800">
-                                {/* Google Maps Embed */}
-                                <iframe
-                                    width="100%"
-                                    height="100%"
-                                    style={{ border: 0 }}
-                                    loading="lazy"
-                                    allowFullScreen
-                                    referrerPolicy="no-referrer-when-downgrade"
-                                    src="https://maps.google.com/maps?q=Shree%20Chowdeshwari%20Medicals&t=&z=13&ie=UTF8&iwloc=&output=embed"
-                                    title="Google Map Location"
-                                ></iframe>
+                                {/* Placeholder for extra column or empty */}
                             </div>
                         </div>
                     </div>
