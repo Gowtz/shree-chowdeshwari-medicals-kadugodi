@@ -1,5 +1,8 @@
+"use client";
+
 import Image from "next/image";
 import { ShoppingCart } from "lucide-react";
+import { motion } from "framer-motion";
 
 const products = [
     {
@@ -7,30 +10,45 @@ const products = [
         name: "Digital Thermometer",
         category: "Healthcare Devices",
         price: "$12.99",
-        imageSrc: "https://placehold.co/300x300/e2e8f0/1e293b?text=Thermometer",
+        imageSrc: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=2030&auto=format&fit=crop",
     },
     {
         id: 2,
         name: "Vitamin C Supplements",
         category: "Vitamins & Supplements",
         price: "$24.50",
-        imageSrc: "https://placehold.co/300x300/e2e8f0/1e293b?text=Vitamin+C",
+        imageSrc: "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?q=80&w=2069&auto=format&fit=crop",
     },
     {
         id: 3,
         name: "N95 Face Mask (Pack of 5)",
         category: "Personal Care",
         price: "$9.99",
-        imageSrc: "https://placehold.co/300x300/e2e8f0/1e293b?text=Face+Mask",
+        imageSrc: "https://images.unsplash.com/photo-1586942593568-29361efcd571?q=80&w=2070&auto=format&fit=crop",
     },
     {
         id: 4,
         name: "First Aid Kit",
         category: "Emergency Care",
         price: "$35.00",
-        imageSrc: "https://placehold.co/300x300/e2e8f0/1e293b?text=First+Aid",
+        imageSrc: "https://images.unsplash.com/photo-1603398938378-e54eab446dde?q=80&w=2070&auto=format&fit=crop",
     },
 ];
+
+const container = {
+    hidden: { opacity: 0 },
+    show: {
+        opacity: 1,
+        transition: {
+            staggerChildren: 0.1,
+        },
+    },
+};
+
+const item = {
+    hidden: { opacity: 0, y: 20 },
+    show: { opacity: 1, y: 0 },
+};
 
 export function Products() {
     return (
@@ -44,24 +62,29 @@ export function Products() {
                         Check out our most popular healthcare products and medicines.
                     </p>
                 </div>
-                <div className="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-4">
+                <motion.div
+                    variants={container}
+                    initial="hidden"
+                    whileInView="show"
+                    viewport={{ once: true }}
+                    className="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-4"
+                >
                     {products.map((product) => (
-                        <article
+                        <motion.article
                             key={product.id}
-                            className="flex flex-col items-start justify-between bg-white rounded-2xl p-4 shadow-sm hover:shadow-md transition-shadow"
+                            variants={item}
+                            className="flex flex-col items-start justify-between bg-white rounded-2xl p-4 shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
                         >
-                            <div className="relative w-full aspect-square overflow-hidden rounded-xl bg-gray-100">
-                                {/* Using a standard img tag for external placeholder to avoid Next.js config issues for now, 
-                    but in production should use Next Image with configured domains */}
+                            <div className="relative w-full aspect-square overflow-hidden rounded-xl bg-gray-100 group">
                                 <img
                                     src={product.imageSrc}
                                     alt={product.name}
-                                    className="absolute inset-0 h-full w-full object-cover"
+                                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
                                 />
                             </div>
                             <div className="mt-4 flex w-full justify-between items-start">
                                 <div>
-                                    <h3 className="text-lg font-semibold leading-6 text-gray-900 group-hover:text-gray-600">
+                                    <h3 className="text-lg font-semibold leading-6 text-gray-900 group-hover:text-primary transition-colors">
                                         <a href="#">
                                             <span className="absolute inset-0" />
                                             {product.name}
@@ -79,9 +102,9 @@ export function Products() {
                                     <span className="sr-only">Add to cart</span>
                                 </button>
                             </div>
-                        </article>
+                        </motion.article>
                     ))}
-                </div>
+                </motion.div>
             </div>
         </div>
     );

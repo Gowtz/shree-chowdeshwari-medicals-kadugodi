@@ -1,4 +1,7 @@
+"use client";
+
 import { Truck, ShieldCheck, Clock, HeartPulse } from "lucide-react";
+import { motion } from "framer-motion";
 
 const features = [
     {
@@ -45,10 +48,17 @@ export function Features() {
                 </div>
                 <div className="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-4xl">
                     <dl className="grid max-w-xl grid-cols-1 gap-x-8 gap-y-10 lg:max-w-none lg:grid-cols-2 lg:gap-y-16">
-                        {features.map((feature) => (
-                            <div key={feature.name} className="relative pl-16">
+                        {features.map((feature, index) => (
+                            <motion.div
+                                key={feature.name}
+                                initial={{ opacity: 0, y: 20 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ duration: 0.5, delay: index * 0.1 }}
+                                className="relative pl-16 group"
+                            >
                                 <dt className="text-base font-semibold leading-7 text-gray-900">
-                                    <div className="absolute left-0 top-0 flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
+                                    <div className="absolute left-0 top-0 flex h-10 w-10 items-center justify-center rounded-lg bg-primary transition-colors group-hover:bg-primary-600">
                                         <feature.icon
                                             className="h-6 w-6 text-white"
                                             aria-hidden="true"
@@ -59,7 +69,7 @@ export function Features() {
                                 <dd className="mt-2 text-base leading-7 text-gray-600">
                                     {feature.description}
                                 </dd>
-                            </div>
+                            </motion.div>
                         ))}
                     </dl>
                 </div>
