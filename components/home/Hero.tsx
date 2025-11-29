@@ -1,104 +1,148 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Play } from "lucide-react";
 import { motion } from "framer-motion";
 
 export function Hero() {
     return (
-        <div className="relative isolate pt-14 overflow-hidden">
-            {/* Background Gradients */}
-            <div
-                className="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80"
-                aria-hidden="true"
-            >
-                <div
-                    className="relative left-[calc(50%-11rem)] aspect-[1155/678] w-[36.125rem] -translate-x-1/2 rotate-[30deg] bg-gradient-to-tr from-primary-200 to-secondary-200 opacity-40 sm:left-[calc(50%-30rem)] sm:w-[72.1875rem]"
-                    style={{
-                        clipPath:
-                            "polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)",
-                    }}
-                />
-            </div>
-
-            <div className="py-24 sm:py-32 lg:pb-40">
-                <div className="mx-auto max-w-7xl px-6 lg:px-8">
-                    <div className="mx-auto max-w-2xl text-center">
+        <section className="relative bg-gradient-to-br from-[#E8F5E9] to-[#C8E6C9] overflow-hidden py-20 px-3">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+                <div className="grid md:grid-cols-2 gap-8 items-center">
+                    {/* Left Content */}
+                    <div className="space-y-6 z-10">
                         <motion.div
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5 }}
                         >
-                            {/* Discount Badge */}
-                            <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-primary-100 to-secondary-100 px-4 py-2 text-sm font-semibold text-primary-700 ring-1 ring-inset ring-primary-200">
-                                <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 20 20">
-                                    <path fillRule="evenodd" d="M5 2a1 1 0 011 1v1h1a1 1 0 010 2H6v1a1 1 0 01-2 0V6H3a1 1 0 010-2h1V3a1 1 0 011-1zm0 10a1 1 0 011 1v1h1a1 1 0 110 2H6v1a1 1 0 11-2 0v-1H3a1 1 0 110-2h1v-1a1 1 0 011-1zM12 2a1 1 0 01.967.744L14.146 7.2 17.5 9.134a1 1 0 010 1.732l-3.354 1.935-1.18 4.455a1 1 0 01-1.933 0L9.854 12.8 6.5 10.866a1 1 0 010-1.732l3.354-1.935 1.18-4.455A1 1 0 0112 2z" clipRule="evenodd" />
-                                </svg>
-                                <span>Get 10% OFF on medicine</span>
+                            <div className="inline-block bg-white px-4 py-2 rounded-full shadow-sm">
+                                <span className="text-[#4CAF50]"> 10% Off on prescription medicines</span>
                             </div>
+                        </motion.div>
 
-                            <h1 className="text-4xl font-bold tracking-tight text-primary-600 sm:text-6xl">
-                                Get Your Medicines With Most Care
+                        <motion.div
+                            initial={{ opacity: 0, y: 20 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.5, delay: 0.1 }}
+                        >
+                            <h1 className="text-gray-900 text-4xl md:text-5xl lg:text-6xl font-bold">
+                                Shree Chowdeshwari Medicals
                             </h1>
-                            <p className="mt-6 text-lg leading-8 text-gray-600">
-                                We provide the best quality medicines and healthcare products at affordable prices.
-                                Your health is our priority. Trusted by thousands of happy customers.
-                            </p>
                         </motion.div>
 
                         <motion.div
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5, delay: 0.2 }}
-                            className="mt-10 flex items-center justify-center gap-x-6"
                         >
-                            <a
-                                href="https://maps.app.goo.gl/E5xju53qwBzFzWyC8"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/30 hover:bg-primary-600 hover:shadow-primary/40 transition-all transform hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-                            >
-                                Visit Now
-                            </a>
-                            <a
-                                href="tel:+919876543210"
-                                className="rounded-full border-2 border-primary bg-transparent px-6 py-3 text-sm font-semibold text-primary hover:bg-primary hover:text-white transition-all transform hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-                            >
-                                Call Now
-                            </a>
+                            <p className="text-gray-700 text-xl">
+                                Your health, our priority. Get medicines delivered to your doorstep in 30 minutes.
+                            </p>
+                        </motion.div>
+
+                        <motion.div
+                            initial={{ opacity: 0, y: 20 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.5, delay: 0.3 }}
+                            className="flex flex-wrap gap-4"
+                        >
+                            <button className="bg-gray-900 hover:bg-gray-800 text-white px-8 py-3 rounded-lg flex items-center transition-colors">
+                                Shop Now
+                                <ArrowRight className="w-5 h-5 ml-2" />
+                            </button>
+                            <button className="border-2 border-gray-900 text-gray-900 hover:bg-gray-100 px-8 py-3 rounded-lg flex items-center transition-colors">
+                                <Play className="w-5 h-5 mr-2" />
+                                How it works
+                            </button>
+                        </motion.div>
+
+                        <motion.div
+                            initial={{ opacity: 0, y: 20 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            transition={{ duration: 0.5, delay: 0.4 }}
+                            className="flex items-center gap-8 pt-4"
+                        >
+                            <div>
+                                <div className="text-gray-900 text-2xl font-bold">10,000+</div>
+                                <div className="text-gray-600">Products</div>
+                            </div>
+                            <div className="w-px h-12 bg-gray-300"></div>
+                            <div>
+                                <div className="text-gray-900 text-2xl font-bold">24/7</div>
+                                <div className="text-gray-600">Available</div>
+                            </div>
+                            <div className="w-px h-12 bg-gray-300"></div>
+                            <div>
+                                <div className="text-gray-900 text-2xl font-bold">30 min</div>
+                                <div className="text-gray-600">Delivery</div>
+                            </div>
                         </motion.div>
                     </div>
 
-                    <motion.div
-                        initial={{ opacity: 0, scale: 0.95 }}
-                        animate={{ opacity: 1, scale: 1 }}
-                        transition={{ duration: 0.7, delay: 0.4 }}
-                        className="mt-16 flow-root sm:mt-24"
-                    >
-                        <div className="-m-2 rounded-xl bg-gray-900/5 p-2 ring-1 ring-inset ring-gray-900/10 lg:-m-4 lg:rounded-2xl lg:p-4 backdrop-blur-sm">
-                            {/* Placeholder for Hero Image */}
-                            <div className="aspect-[16/9] w-full rounded-md bg-white object-cover shadow-2xl flex items-center justify-center text-gray-400 bg-gradient-to-br from-gray-50 to-gray-100 overflow-hidden relative">
-                                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1631549916768-4119b2d5f926?q=80&w=2979&auto=format&fit=crop')] bg-cover bg-center opacity-90 hover:scale-105 transition-transform duration-700"></div>
-                                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
-                                <span className="relative z-10 text-white text-xl font-bold drop-shadow-md">Premium Healthcare Services</span>
-                            </div>
+                    {/* Right Illustration */}
+                    <div className="relative h-[300px] sm:h-[350px] md:h-[500px] mt-8 md:mt-0">
+                        {/* Decorative circles */}
+                        <div className="absolute top-4 right-4 md:top-10 md:right-10 w-32 h-32 md:w-64 md:h-64 bg-white/40 rounded-full blur-3xl"></div>
+                        <div className="absolute bottom-4 left-4 md:bottom-10 md:left-10 w-24 h-24 md:w-48 md:h-48 bg-[#4CAF50]/30 rounded-full blur-2xl"></div>
+
+                        {/* Main illustration placeholder - can be replaced with actual illustration */}
+                        <div className="relative z-10 h-full flex items-center justify-center">
+                            <motion.div
+                                initial={{ opacity: 0, scale: 0.9 }}
+                                animate={{ opacity: 1, scale: 1 }}
+                                transition={{ duration: 0.7, delay: 0.5 }}
+                                className="w-48 h-48 sm:w-64 sm:h-64 md:w-80 md:h-80 bg-white rounded-full flex items-center justify-center shadow-2xl"
+                            >
+                                <svg className="w-36 h-36 sm:w-48 sm:h-48 md:w-64 md:h-64" viewBox="0 0 200 200" fill="none">
+                                    {/* Pharmacist icon */}
+                                    <circle cx="100" cy="70" r="30" fill="#4CAF50" />
+                                    <path d="M70 100 Q70 95 75 95 L125 95 Q130 95 130 100 L130 180 Q130 185 125 185 L75 185 Q70 185 70 180 Z" fill="#4CAF50" />
+                                    <circle cx="85" cy="130" r="8" fill="white" />
+                                    <circle cx="115" cy="130" r="8" fill="white" />
+                                    <rect x="95" y="145" width="10" height="25" rx="2" fill="white" />
+                                </svg>
+                            </motion.div>
                         </div>
-                    </motion.div>
+
+                        {/* Floating cards */}
+                        <motion.div
+                            initial={{ opacity: 0, x: -20 }}
+                            animate={{ opacity: 1, x: 0 }}
+                            transition={{ duration: 0.6, delay: 0.6 }}
+                            className="absolute top-4 left-0 md:top-20 md:left-0 bg-white p-3 md:p-4 rounded-xl shadow-lg animate-bounce max-w-[160px] md:max-w-none z-10"
+                        >
+                            <div className="flex items-center gap-2 md:gap-3">
+                                <div className="w-8 h-8 md:w-10 md:h-10 bg-[#FFE5E5] rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <span className="text-xl md:text-2xl">💊</span>
+                                </div>
+                                <div className="min-w-0">
+                                    <div className="text-gray-900 font-semibold text-sm md:text-base">Fast Delivery</div>
+                                    <div className="text-gray-500 text-xs md:text-sm">30 minutes</div>
+                                </div>
+                            </div>
+                        </motion.div>
+
+                        <motion.div
+                            initial={{ opacity: 0, x: 20 }}
+                            animate={{ opacity: 1, x: 0 }}
+                            transition={{ duration: 0.6, delay: 0.7 }}
+                            className="absolute bottom-4 right-0 md:bottom-20 md:right-0 bg-white p-3 md:p-4 rounded-xl shadow-lg animate-bounce max-w-[160px] md:max-w-none z-10"
+                            style={{ animationDelay: '1s' }}
+                        >
+                            <div className="flex items-center gap-2 md:gap-3">
+                                <div className="w-8 h-8 md:w-10 md:h-10 bg-[#E8F4FF] rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <span className="text-xl md:text-2xl">✓</span>
+                                </div>
+                                <div className="min-w-0">
+                                    <div className="text-gray-900 font-semibold text-sm md:text-base">Verified</div>
+                                    <div className="text-gray-500 text-xs md:text-sm">100% Genuine</div>
+                                </div>
+                            </div>
+                        </motion.div>
+                    </div>
                 </div>
             </div>
-
-            <div
-                className="absolute inset-x-0 top-[calc(100%-13rem)] -z-10 transform-gpu overflow-hidden blur-3xl sm:top-[calc(100%-30rem)]"
-                aria-hidden="true"
-            >
-                <div
-                    className="relative left-[calc(50%+3rem)] aspect-[1155/678] w-[36.125rem] -translate-x-1/2 bg-gradient-to-tr from-secondary-200 to-primary-200 opacity-40 sm:left-[calc(50%+36rem)] sm:w-[72.1875rem]"
-                    style={{
-                        clipPath:
-                            "polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)",
-                    }}
-                />
-            </div>
-        </div>
+        </section>
     );
 }
