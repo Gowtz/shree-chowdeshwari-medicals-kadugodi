@@ -9,8 +9,30 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Shree Chowdeshwari Medicals | Trusted Pharmacy",
-  description: "Get your medicines with most care. Trusted pharmacy for all your healthcare needs.",
+  title: "Shree Chowdeshwari Medicals | Trusted Pharmacy in Bengaluru",
+  description: "Your trusted partner for health and wellness. Quality medicines, expert care, and reliable service. Get medicines delivered to your doorstep in 30 minutes. 10,000+ products available 24/7.",
+  keywords: "pharmacy, medicines, medical store, Bengaluru, healthcare, prescription medicines, OTC medicines, health and wellness, medical supplies",
+  authors: [{ name: "Shree Chowdeshwari Medicals" }],
+  openGraph: {
+    title: "Shree Chowdeshwari Medicals | Trusted Pharmacy",
+    description: "Your trusted partner for health and wellness. Quality medicines, expert care, and reliable service.",
+    type: "website",
+    locale: "en_IN",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function RootLayout({

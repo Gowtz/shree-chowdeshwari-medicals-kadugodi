@@ -1,5 +1,3 @@
-"use client";
-
 import { Card } from "@/components/ui/card";
 import { Pill, Heart, Sparkles, Baby, Bandage, Dumbbell, LucideIcon } from "lucide-react";
 import { categoriesData } from "@/data/categories";

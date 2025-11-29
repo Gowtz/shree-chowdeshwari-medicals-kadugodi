@@ -21,18 +21,15 @@ export function Footer() {
                             Your trusted partner for health and wellness. Quality medicines, expert care, and reliable service for all your healthcare needs.
                         </p>
                         <div className="flex space-x-4">
-                            <Link href="#" className="text-gray-400 hover:text-white transition-colors">
-                                <span className="sr-only">Facebook</span>
+                            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
                                 <Facebook className="h-5 w-5" aria-hidden="true" />
-                            </Link>
-                            <Link href="#" className="text-gray-400 hover:text-white transition-colors">
-                                <span className="sr-only">Instagram</span>
+                            </a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Instagram">
                                 <Instagram className="h-5 w-5" aria-hidden="true" />
-                            </Link>
-                            <Link href="#" className="text-gray-400 hover:text-white transition-colors">
-                                <span className="sr-only">Twitter</span>
+                            </a>
+                            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="Twitter">
                                 <Twitter className="h-5 w-5" aria-hidden="true" />
-                            </Link>
+                            </a>
                         </div>
                     </div>
 
@@ -143,8 +140,8 @@ export function Footer() {
                             &copy; {new Date().getFullYear()} Shree Chowdeshwari Medicals. All rights reserved.
                         </p>
                         <div className="flex gap-6 text-xs text-gray-400">
-                            <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
-                            <Link href="#" className="hover:text-white transition-colors">Terms of Service</Link>
+                            <span className="text-gray-400">Privacy Policy</span>
+                            <span className="text-gray-400">Terms of Service</span>
                         </div>
                     </div>
                 </div>

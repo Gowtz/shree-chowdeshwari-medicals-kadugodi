@@ -35,7 +35,7 @@ export function Header() {
                 "fixed top-0 inset-x-0 z-50 transition-all duration-300",
                 scrolled
                     ? "bg-white shadow-md py-3 md:py-4"
-                    : "bg-white py-4 md:py-6"
+                    : "bg-transparent py-4 md:py-6"
             )}
         >
             <nav
