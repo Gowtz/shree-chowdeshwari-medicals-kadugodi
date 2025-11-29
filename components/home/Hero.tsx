@@ -29,7 +29,7 @@ export function Hero() {
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5 }}
                         >
-                            <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl bg-clip-text text-transparent bg-gradient-to-r from-primary-600 to-primary-400">
+                            <h1 className="text-4xl font-bold tracking-tight text-primary-600 sm:text-6xl">
                                 Get Your Medicines With Most Care
                             </h1>
                             <p className="mt-6 text-lg leading-8 text-gray-600">
@@ -44,18 +44,20 @@ export function Hero() {
                             transition={{ duration: 0.5, delay: 0.2 }}
                             className="mt-10 flex items-center justify-center gap-x-6"
                         >
-                            <Link
-                                href="#products"
+                            <a
+                                href="https://maps.app.goo.gl/E5xju53qwBzFzWyC8"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-primary/30 hover:bg-primary-600 hover:shadow-primary/40 transition-all transform hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
                             >
-                                Shop Now
-                            </Link>
-                            <Link
-                                href="#about"
-                                className="text-sm font-semibold leading-6 text-gray-900 flex items-center gap-1 group"
+                                Visit Now
+                            </a>
+                            <a
+                                href="tel:+919876543210"
+                                className="rounded-full border-2 border-primary bg-transparent px-6 py-3 text-sm font-semibold text-primary hover:bg-primary hover:text-white transition-all transform hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
                             >
-                                Learn more <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                            </Link>
+                                Call Now
+                            </a>
                         </motion.div>
                     </div>
 

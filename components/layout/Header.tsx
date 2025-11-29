@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { Menu, X, ShoppingCart, User } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -75,14 +75,7 @@ export function Header() {
                         </Link>
                     ))}
                 </div>
-                <div className="hidden lg:flex lg:flex-1 lg:justify-end gap-4">
-                    <button className="text-sm font-semibold leading-6 text-gray-900 hover:text-primary transition-colors">
-                        <ShoppingCart className="h-6 w-6" />
-                    </button>
-                    <Link href="#" className="text-sm font-semibold leading-6 text-gray-900 hover:text-primary flex items-center gap-1 transition-colors">
-                        Login <span aria-hidden="true">&rarr;</span>
-                    </Link>
-                </div>
+
             </nav>
 
             {/* Mobile menu */}
@@ -128,14 +121,7 @@ export function Header() {
                                             </Link>
                                         ))}
                                     </div>
-                                    <div className="py-6">
-                                        <Link
-                                            href="#"
-                                            className="-mx-3 block rounded-lg px-3 py-2.5 text-base font-semibold leading-7 text-gray-900 hover:bg-gray-50"
-                                        >
-                                            Log in
-                                        </Link>
-                                    </div>
+
                                 </div>
                             </div>
                         </div>

@@ -85,10 +85,7 @@ export function Products() {
                             <div className="mt-4 flex w-full justify-between items-start">
                                 <div>
                                     <h3 className="text-lg font-semibold leading-6 text-gray-900 group-hover:text-primary transition-colors">
-                                        <a href="#">
-                                            <span className="absolute inset-0" />
-                                            {product.name}
-                                        </a>
+                                        {product.name}
                                     </h3>
                                     <p className="mt-1 text-sm leading-6 text-gray-500">
                                         {product.category}
