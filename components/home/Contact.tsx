@@ -1,5 +1,4 @@
 "use client";
-
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -37,8 +36,7 @@ export function Contact() {
                                     <dt className="sr-only">Address</dt>
                                     <dd className="text-base font-semibold leading-7 text-gray-900">Address</dd>
                                     <dd className="mt-1 text-base leading-7 text-gray-600">
-                                        123 Medical Street, Health City<br />
-                                        Bangalore, Karnataka 560001
+                                     Station Rd, Kadugodi, Bengaluru, Karnataka 560067
                                     </dd>
                                 </div>
                             </div>

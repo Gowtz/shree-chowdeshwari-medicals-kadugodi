@@ -8,10 +8,10 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const navigation = [
     { name: "Home", href: "/" },
-    { name: "About Us", href: "#about" },
-    { name: "Medicines", href: "#medicines" },
-    { name: "Health Care", href: "#healthcare" },
-    { name: "Contact Us", href: "#contact" },
+    { name: "Why Choose Us", href: "#why-choose-us" },
+    { name: "Categories", href: "#categories" },
+    { name: "Testimonials", href: "#testimonials" },
+    { name: "Contact", href: "#contact" },
 ];
 
 export function Header() {

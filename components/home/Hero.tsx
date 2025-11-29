@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Play } from "lucide-react";
+import { ArrowRight, Phone, Star } from "lucide-react";
 import { motion } from "framer-motion";
 
 export function Hero() {
@@ -29,6 +29,31 @@ export function Hero() {
                             <h1 className="text-gray-900 text-4xl md:text-5xl lg:text-6xl font-bold">
                                 Shree Chowdeshwari Medicals
                             </h1>
+                            {/* Google Rating Stars */}
+                            <div className="flex items-center gap-2 mt-4">
+                                <div className="flex items-center gap-0.5">
+                                    {[...Array(5)].map((_, i) => {
+                                        const rating = 4.8;
+                                        const starValue = i + 1;
+                                        const isFullStar = starValue <= Math.floor(rating);
+                                        
+                                        return (
+                                            <Star
+                                                key={i}
+                                                className={`w-5 h-5 ${
+                                                    isFullStar
+                                                        ? "fill-[#FFC107] text-[#FFC107]"
+                                                        : "fill-gray-300 text-gray-300"
+                                                }`}
+                                            />
+                                        );
+                                    })}
+                                </div>
+                                <div className="flex items-center gap-2">
+                                    <span className="text-gray-900 font-semibold text-lg">4.8</span>
+                                    <span className="text-gray-600 text-sm">(250+ Google Reviews)</span>
+                                </div>
+                            </div>
                         </motion.div>
 
                         <motion.div
@@ -47,14 +72,22 @@ export function Hero() {
                             transition={{ duration: 0.5, delay: 0.3 }}
                             className="flex flex-wrap gap-4"
                         >
-                            <button className="bg-gray-900 hover:bg-gray-800 text-white px-8 py-3 rounded-lg flex items-center transition-colors">
-                                Shop Now
+                            <a 
+                                href="https://maps.app.goo.gl/E5xju53qwBzFzWyC8"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="bg-gray-900 hover:bg-gray-800 text-white px-8 py-3 rounded-lg flex items-center transition-colors"
+                            >
+                                Visit Now
                                 <ArrowRight className="w-5 h-5 ml-2" />
-                            </button>
-                            <button className="border-2 border-gray-900 text-gray-900 hover:bg-gray-100 px-8 py-3 rounded-lg flex items-center transition-colors">
-                                <Play className="w-5 h-5 mr-2" />
-                                How it works
-                            </button>
+                            </a>
+                            <a 
+                                href="#contact"
+                                className="border-2 border-gray-900 text-gray-900 hover:bg-gray-100 px-8 py-3 rounded-lg flex items-center transition-colors"
+                            >
+                                <Phone className="w-5 h-5 mr-2" />
+                                Contact Us
+                            </a>
                         </motion.div>
 
                         <motion.div

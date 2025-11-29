@@ -23,9 +23,6 @@ export function Categories() {
             <h2 className="text-gray-900 mb-2">Shop by Category</h2>
             <p className="text-gray-600">Browse our wide range of healthcare products</p>
           </div>
-          <button className="text-[#4CAF50] hover:underline hidden md:block">
-            View All →
-          </button>
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
